@@ -52,7 +52,8 @@
 |---|---|
 | 🏛️ **Entity** | Omega Point Solutions LLC (Illinois) |
 | ✅ **SAM.gov** | **ACTIVE** · UEI `U95HZTS97YK8` · CAGE `225D1` (renews 2027-06-24) |
-| 🎖️ **Small-business status** | Service-Disabled Veteran-Owned (SDVOSB) — SBA **VetCert** application submitted, pending |
+| 🏛️ **Illinois GATA** | Grantee ID `711130` (grants.illinois.gov) |
+| 🎖️ **Small-business status** | Service-Disabled Veteran-Owned (SDVOSB) — SBA **VetCert certified** (July 2026) |
 | 🛡️ **Compliance** | Section 889-clean · sovereign / on-prem deployable · no foreign-adversary components |
 | 🔢 **Primary NAICS** | `541511` Custom Computer Programming Services |
 | ➕ **Additional NAICS** | `541512` · `541519` · `518210` · `513210` · `541690` · `541618` · `561621` · `561611` |
